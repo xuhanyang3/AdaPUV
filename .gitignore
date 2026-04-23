@@ -1,0 +1,49 @@
+# Root-level allowlist for open-source release
+/*
+
+# Keep repository metadata and selected top-level files
+!.gitignore
+!README.md
+!requirements.txt
+!environment.yaml
+!LICENSE
+
+# Keep source code and scripts
+!src/
+!src/**
+!scripts/
+!scripts/**
+
+# Ignore generated/cache files inside allowed directories
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Logs and runtime artifacts
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
